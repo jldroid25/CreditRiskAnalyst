@@ -62,7 +62,7 @@ An end-to-end **Python + SQLite** portfolio risk surveillance pipeline that stre
 
 ### Prime Brokerage Risk Analyst
 * **Dynamic Margin Multiplier Shocks:** Simulated Initial Margin (IM) haircut expansion (`1.15x` in a mild correction vs. `1.4x` in a credit crunch) to quantify procyclical margin deficits across leveraged hedge funds.
-* **Liquidity & Short-Squeeze Dynamics:** Tracked simultaneous NAV erosion and escalating margin calls—most notably *Kestrel Relative Value* swinging to `-$340.0M` stressed NAV with a `$137.2M` margin deficit under severe stress.
+* **Liquidity & Short-Squeeze Dynamics:** Tracked simultaneous NAV erosion and escalating margin calls most notably *Kestrel Relative Value* swinging to `-$340.0M` stressed NAV with a `$137.2M` margin deficit under severe stress.
 * **ISDA / CSA Trigger Escalation:** Paired daily margin monitoring with **Additional Termination Events (ATEs)** and hard NAV floors to show when a Prime Broker escalates from collecting variation margin to exercising close-out rights.
 
 ---
