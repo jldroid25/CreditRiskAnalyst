@@ -57,7 +57,7 @@ An end-to-end **Python + SQLite** portfolio risk surveillance pipeline that stre
 
 ### Credit Portfolio Management (CPM) Analyst
 * **Cross-Strategy Macro Stress Testing:** Modeled how the same macro shock affects **Private Credit / BDCs** (asset write-downs combined with revolver drawdowns squeezing asset coverage) differently than **Hedge Funds** (leveraged mark-to-market losses, margin calls, and NAV triggers).
-* **Concentration Risk Visibility:** Flagged that **Private Credit** represents **64.5%** (`$1,870.0M`) of total portfolio exposure—highlighting sector concentration before systemic shocks occur.
+* **Concentration Risk Visibility:** Flagged that **Private Credit** represents **64.5%** (`$1,870.0M`) of total portfolio exposure highlighting sector concentration before systemic shocks occur.
 * **Covenant vs. Statutory Early Warnings:** Distinguished bank-level covenant breaches (`<165%` asset coverage, such as *Granite Direct Lending III* at `162.9%` in a mild correction) from critical statutory breaches (`<150%`, such as *Granite* dropping to `143.9%` in a credit crunch).
 
 ### Prime Brokerage Risk Analyst
