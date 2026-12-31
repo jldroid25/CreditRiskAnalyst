@@ -5,21 +5,11 @@ from typing import List, Tuple
 DB_NAME = "portfolio_risk.db"
 
 """
-1) Week 4 brings everything together into:  
-an end-to-end Portfolio Risk  Surveillance Pipeline, 
+End-to-end Portfolio Risk  Surveillance Pipeline.
 
-the exact type of system a Risk Analytics & Reporting Analyst 
-or Credit Portfolio Management (CPM) Analyst 
-
-builds and maintains.
--------------    -----------
-
-2) 
-    Complete Week 4 Python + SQLite Pipeline
 This single self-contained script initializes the SQLite database, 
 seeds a realistic 6-fund institutional portfolio (~$4.5B+ in bank exposure), 
-runs two macro stress scenarios, persists all breaches to breach_logs, 
-and prints an executive CPM dashboard.
+runs two macro stress scenarios, persists all breaches to breach_logs, and prints an executive CPM dashboard.
 
 """
 class PortfolioRiskDashboard:
