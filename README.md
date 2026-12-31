@@ -21,7 +21,7 @@ An end-to-end **Python + SQLite** portfolio risk surveillance pipeline that stre
 ### 1. Mild Correction Scenario
 **Assumptions:** Asset Shock `-5.0%` | Unfunded Draws `20.0%` | IM Haircut Multiplier `1.15x`
 
-![Mild Correction Dashboard Output](1_PRDashboard.jpg)
+![Mild Correction Dashboard Output](https://github.com/jldroid25/CreditRiskAnalyst/blob/main/1_PRDashboard.png)
 
 | Fund Name | Type | Stressed NAV | Key Metric | Status |
 | :--- | :--- | :---: | :--- | :--- |
@@ -35,7 +35,7 @@ An end-to-end **Python + SQLite** portfolio risk surveillance pipeline that stre
 ### 2. Credit Crunch 2020 Scenario
 **Assumptions:** Asset Shock `-15.0%` | Unfunded Draws `50.0%` | IM Haircut Multiplier `1.4x`
 
-![Credit Crunch 2020 Dashboard Output](2_PRDashboard.jpg)
+![Credit Crunch 2020 Dashboard Output](https://github.com/jldroid25/CreditRiskAnalyst/blob/main/2_PRDashboard.png)
 
 | Fund Name | Type | Stressed NAV | Key Metric | Status |
 | :--- | :--- | :---: | :--- | :--- |
