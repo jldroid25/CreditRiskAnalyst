@@ -4,14 +4,6 @@ from typing import List, Tuple
 
 DB_NAME = "portfolio_risk.db"
 
-"""
-End-to-end Portfolio Risk  Surveillance Pipeline.
-
-This single self-contained script initializes the SQLite database, 
-seeds a realistic 6-fund institutional portfolio (~$4.5B+ in bank exposure), 
-runs two macro stress scenarios, persists all breaches to breach_logs, and prints an executive CPM dashboard.
-
-"""
 class PortfolioRiskDashboard:
 
     def __init__(self, db_path: str = DB_NAME):
